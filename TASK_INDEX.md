@@ -17,3 +17,4 @@
 - [DATA SCIENCE — Day 14 Task 1: Missing Values Imputation: E-commerce Product Catalogue](tasks/data-science/day-14-task-01-missing-values-imputation-e-commerce-product-catalogue/README.md)
 - [DATA SCIENCE — Day 14 Task 2: Relational Joins Queries: E-commerce Product Catalogue](tasks/data-science/day-14-task-02-relational-joins-queries-e-commerce-product-catalogue/README.md)
 - [DATA SCIENCE — Day 15 Task 2: Feature Extraction Engineering: E-commerce Product Catalogue](tasks/data-science/day-15-task-02-feature-extraction-engineering-e-commerce-product-catalogue/README.md)
+- [DATA SCIENCE — Day 15 Task 1: Exploratory Statistics Inference: E-commerce Product Catalogue](tasks/data-science/day-15-task-01-exploratory-statistics-inference-e-commerce-product-catalogue/README.md)
