@@ -13,3 +13,4 @@
 - [DATA SCIENCE — Day 12 Task 2: Streamlit Dashboard App: Hospital Appointment Booking](tasks/data-science/day-12-task-02-streamlit-dashboard-app-hospital-appointment-booking/README.md)
 - [DATA SCIENCE — Day 13 Task 2: BeautifulSoup Web Sourcing: E-commerce Product Catalogue](tasks/data-science/day-13-task-02-beautifulsoup-web-sourcing-e-commerce-product-catalogue/README.md)
 - [DATA SCIENCE — Day 13 Task 1: DS Tooling Environment Setup: E-commerce Product Catalogue](tasks/data-science/day-13-task-01-ds-tooling-environment-setup-e-commerce-product-catalogue/README.md)
+- [DATA SCIENCE — Day 12 Task 1: Clustering Algorithms K-Means: Hospital Appointment Booking](tasks/data-science/day-12-task-01-clustering-algorithms-k-means-hospital-appointment-booking/README.md)
