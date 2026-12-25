@@ -16,3 +16,4 @@
 - [DATA SCIENCE — Day 12 Task 1: Clustering Algorithms K-Means: Hospital Appointment Booking](tasks/data-science/day-12-task-01-clustering-algorithms-k-means-hospital-appointment-booking/README.md)
 - [DATA SCIENCE — Day 14 Task 1: Missing Values Imputation: E-commerce Product Catalogue](tasks/data-science/day-14-task-01-missing-values-imputation-e-commerce-product-catalogue/README.md)
 - [DATA SCIENCE — Day 14 Task 2: Relational Joins Queries: E-commerce Product Catalogue](tasks/data-science/day-14-task-02-relational-joins-queries-e-commerce-product-catalogue/README.md)
+- [DATA SCIENCE — Day 15 Task 2: Feature Extraction Engineering: E-commerce Product Catalogue](tasks/data-science/day-15-task-02-feature-extraction-engineering-e-commerce-product-catalogue/README.md)
