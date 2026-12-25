@@ -8,3 +8,4 @@
 - [DATA SCIENCE — Day 10 Task 1: Missing Values Imputation: Hospital Appointment Booking](tasks/data-science/day-10-task-01-missing-values-imputation-hospital-appointment-booking/README.md)
 - [DATA SCIENCE — Day 9 Task 1: DS Tooling Environment Setup: Hospital Appointment Booking](tasks/data-science/day-09-task-01-ds-tooling-environment-setup-hospital-appointment-booking/README.md)
 - [DATA SCIENCE — Day 10 Task 2: Relational Joins Queries: Hospital Appointment Booking](tasks/data-science/day-10-task-02-relational-joins-queries-hospital-appointment-booking/README.md)
+- [DATA SCIENCE — Day 11 Task 2: Feature Extraction Engineering: Hospital Appointment Booking](tasks/data-science/day-11-task-02-feature-extraction-engineering-hospital-appointment-booking/README.md)
