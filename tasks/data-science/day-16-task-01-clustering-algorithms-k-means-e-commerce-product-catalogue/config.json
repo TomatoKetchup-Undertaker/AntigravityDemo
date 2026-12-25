@@ -1,0 +1,5 @@
+{
+  "target_records": 20000,
+  "random_seed": 42,
+  "max_clusters": 6
+}
