@@ -24,3 +24,4 @@
 - [DATA SCIENCE — Day 18 Task 2: Relational Joins Queries: Food Delivery Tracker](tasks/data-science/day-18-task-02-relational-joins-queries-food-delivery-tracker/README.md)
 - [DATA SCIENCE — Day 17 Task 1: DS Tooling Environment Setup: Food Delivery Tracker](tasks/data-science/day-17-task-01-ds-tooling-environment-setup-food-delivery-tracker/README.md)
 - [DATA SCIENCE — Day 18 Task 1: Missing Values Imputation: Food Delivery Tracker](tasks/data-science/day-18-task-01-missing-values-imputation-food-delivery-tracker/README.md)
+- [DATA SCIENCE — Day 19 Task 2: Feature Extraction Engineering: Food Delivery Tracker](tasks/data-science/day-19-task-02-feature-extraction-engineering-food-delivery-tracker/README.md)
