@@ -30,3 +30,4 @@
 - [DATA SCIENCE — Day 21 Task 2: BeautifulSoup Web Sourcing: Student Attendance Portal](tasks/data-science/day-21-task-02-beautifulsoup-web-sourcing-student-attendance-portal/README.md)
 - [DATA SCIENCE — Day 22 Task 1: Missing Values Imputation: Student Attendance Portal](tasks/data-science/day-22-task-01-missing-values-imputation-student-attendance-portal/README.md)
 - [DATA SCIENCE — Day 21 Task 1: DS Tooling Environment Setup: Student Attendance Portal](tasks/data-science/day-21-task-01-ds-tooling-environment-setup-student-attendance-portal/README.md)
+- [DATA SCIENCE — Day 20 Task 2: Streamlit Dashboard App: Food Delivery Tracker](tasks/data-science/day-20-task-02-streamlit-dashboard-app-food-delivery-tracker/README.md)
