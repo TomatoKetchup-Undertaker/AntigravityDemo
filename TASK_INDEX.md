@@ -20,3 +20,4 @@
 - [DATA SCIENCE — Day 15 Task 1: Exploratory Statistics Inference: E-commerce Product Catalogue](tasks/data-science/day-15-task-01-exploratory-statistics-inference-e-commerce-product-catalogue/README.md)
 - [DATA SCIENCE — Day 16 Task 1: Clustering Algorithms K-Means: E-commerce Product Catalogue](tasks/data-science/day-16-task-01-clustering-algorithms-k-means-e-commerce-product-catalogue/README.md)
 - [DATA SCIENCE — Day 16 Task 2: Streamlit Dashboard App: E-commerce Product Catalogue](tasks/data-science/day-16-task-02-streamlit-dashboard-app-e-commerce-product-catalogue/README.md)
+- [DATA SCIENCE — Day 17 Task 2: BeautifulSoup Web Sourcing: Food Delivery Tracker](tasks/data-science/day-17-task-02-beautifulsoup-web-sourcing-food-delivery-tracker/README.md)
