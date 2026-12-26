@@ -34,3 +34,4 @@
 - [DATA SCIENCE — Day 22 Task 2: Relational Joins Queries: Student Attendance Portal](tasks/data-science/day-22-task-02-relational-joins-queries-student-attendance-portal/README.md)
 - [DATA SCIENCE — Day 23 Task 2: Feature Extraction Engineering: Student Attendance Portal](tasks/data-science/day-23-task-02-feature-extraction-engineering-student-attendance-portal/README.md)
 - [DATA SCIENCE — Day 23 Task 1: Exploratory Statistics Inference: Student Attendance Portal](tasks/data-science/day-23-task-01-exploratory-statistics-inference-student-attendance-portal/README.md)
+- [DATA SCIENCE — Day 24 Task 2: Streamlit Dashboard App: Student Attendance Portal](tasks/data-science/day-24-task-02-streamlit-dashboard-app-student-attendance-portal/README.md)
